@@ -1,39 +1,21 @@
- <p align="center">
-    <br>
-    <img src="https://github.com/am15h/tflite_flutter_plugin/raw/update_readme/docs/tflite_flutter_cover.png"/>
-    </br>
-</p>
-<p align="center">
-
-   <a href="https://flutter.dev">
-     <img src="https://img.shields.io/badge/Platform-Flutter-02569B?logo=flutter"
-       alt="Platform" />
-   </a>
-   <a href="https://pub.dartlang.org/packages/tflite_flutter">
-     <img src="https://img.shields.io/pub/v/tflite_flutter.svg"
-       alt="Pub Package" />
-   </a>
-    <a href="https://pub.dev/documentation/tflite_flutter/latest/tflite_flutter/tflite_flutter-library.html">
-        <img alt="Docs" src="https://readthedocs.org/projects/hubdb/badge/?version=latest">
-    </a>
-    <a href="https://opensource.org/licenses/Apache-2.0"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg"></a>
-
-</a>
-</p>
+> [!CAUTION]
+> # This package is deprecated
+>
+> **`tflite_flutter` is no longer maintained.** Use **[`flutter_litert`](https://pub.dev/packages/flutter_litert)** instead.
+>
+> ### [View migration guide](https://github.com/google-ai-edge/flutter_litert#migrating-from-tflite_flutter)
 
 ## Announcement
 
-Update: 26 April, 2023
+Update: 8 December, 2026
 
-This repo is a TensorFlow managed fork of the [tflite_flutter_plugin](https://github.com/am15h/tflite_flutter_plugin) project by the amazing Amish Garg. The goal of this project is to support our Flutter community in creating machine-learning backed apps with the TensorFlow Lite framework.
+This repository is no longer maintained. Development of the LiteRT (formerly TensorFlow Lite) plugin for Flutter continues in [google-ai-edge/flutter_litert](https://github.com/google-ai-edge/flutter_litert), published on pub.dev as [`flutter_litert`](https://pub.dev/packages/flutter_litert).
 
-This project is currently a work-in-progress as we update it to create a working plugin that meets the latest and greatest Flutter and TensorFlow Lite standards. That said, *pull requests and contributions are more than welcome* and will be reviewed by TensorFlow or Flutter team members. We thank you for your understanding as we make progress on this update.
+`flutter_litert` started as a fork of this plugin and keeps the `Interpreter` API source-compatible. It also bundles the native libraries for every platform, adds Flutter Web support, and adds the `CompiledModel` API for GPU and NPU acceleration. See the [migration guide](https://github.com/google-ai-edge/flutter_litert#migrating-from-tflite_flutter).
 
-Feel free to reach out to us by posting in the issues or discussion areas.
+Please open new issues and pull requests in [google-ai-edge/flutter_litert](https://github.com/google-ai-edge/flutter_litert/issues).
 
-Thanks!
-
-- PaulTR
+Thanks to Amish Garg, who created the original tflite_flutter_plugin, and to everyone who contributed here.
 
 ## Overview
 
@@ -130,7 +112,7 @@ install(
 
 ## TFLite Flutter Helper Library
 
-The helper library has been deprecated. New development underway for a replacement at <https://github.com/google/flutter-mediapipe>. Current timeline is to have wide support by the end of August, 2023.
+The helper library is deprecated. For ready-made vision, text and audio tasks, use [MediaPipe Tasks for Flutter](https://github.com/google/flutter-mediapipe), published on pub.dev as [`mediapipe_vision`](https://pub.dev/packages/mediapipe_vision), [`mediapipe_text`](https://pub.dev/packages/mediapipe_text), [`mediapipe_audio`](https://pub.dev/packages/mediapipe_audio), [`mediapipe_decision`](https://pub.dev/packages/mediapipe_decision) and [`mediapipe_retrieval`](https://pub.dev/packages/mediapipe_retrieval).
 
 ## Import
 
